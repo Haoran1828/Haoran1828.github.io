@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming](https://arxiv.org/abs/2609.21102) has been accepted to ICLR 2027.
+My first-author paper [Spectral Deflation for Factorization-Free Matrix Filtering in Muon and Semidefinite Programming](https://arxiv.org/abs/2609.21102) has been accepted to ICLR 2027.
